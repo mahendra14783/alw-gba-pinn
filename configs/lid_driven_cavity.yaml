@@ -1,0 +1,24 @@
+# 2D lid-driven cavity flow configuration
+problem: lid_driven_cavity
+Re: 100.0
+n_input: 2
+n_output: 3
+n_hidden: 100
+n_layers: 3
+activation: tanh
+x_min: 0.0
+x_max: 1.0
+y_min: 0.0
+y_max: 1.0
+U_lid: 1.0
+n_pde: 8000
+n_bc: 800
+n_epochs: 20000
+lr: 0.01
+val_split: 0.1
+seed: 42
+log_freq: 500
+save_dir: results/lid_cavity
+method: alw_gba
+alpha: 1.0
+lambda_bc: 10.0

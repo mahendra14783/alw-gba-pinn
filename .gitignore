@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+venv/
+.venv/
+
+# Results and checkpoints
+results/
+*.pt
+*.pth
+*.h5
+
+# Figures (regenerate from scripts)
+results/figures/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Distribution
+dist/
+build/
+*.egg-info/
