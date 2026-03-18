@@ -1,4 +1,5 @@
-# ALW-GBA PINN: Adaptive Loss Weighting with Gradient-Based Attention for Physics-Informed Neural Networks
+# A Novel Adaptive Loss Weighting- Gradient-Based Attention Framework for
+Physics-Informed Neural Networks in Flow Simulation
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
@@ -7,9 +8,10 @@
 
 Official implementation of:
 
-> **An Adaptive Gradient-Attention Framework for Boundary Condition Enforcement in Physics-Informed Neural Networks for Computational Fluid Dynamics**
+> **A Novel Adaptive Loss Weighting- Gradient-Based Attention Framework for
+Physics-Informed Neural Networks in Flow Simulation**
 > Mahendra Singh Sisodia, Venkat Prasad Padhy
-> *Engineering Applications of Artificial Intelligence*, 2025 (under review)
+
 
 ---
 
@@ -190,17 +192,7 @@ bash scripts/run_all_benchmarks.sh --problem lid_cavity --seed 42
 
 ---
 
-## Citation
 
-```bibtex
-@article{sisodia2025alwgba,
-  title   = {An Adaptive Gradient-Attention Framework for Boundary Condition Enforcement
-             in Physics-Informed Neural Networks for Computational Fluid Dynamics},
-  author  = {Sisodia, Mahendra Singh and Padhy, Venkat Prasad},
-  journal = {Engineering Applications of Artificial Intelligence},
-  year    = {2025},
-  note    = {Under review, manuscript EAAI-25-14966}
-}
 ```
 
 ---
